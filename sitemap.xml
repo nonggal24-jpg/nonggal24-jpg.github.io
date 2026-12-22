@@ -3,12 +3,32 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nonggal24-jpg.github.io/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://nonggal24-jpg.github.io/img/hero-shower.jpg</image:loc>
       <image:title>천안 펜타포트 샤워부스 10mm 강화유리 파티션 교체</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nonggal24-jpg.github.io/img/case5-after.jpg</image:loc>
+      <image:title>불에 탄 화장실 문짝 복원·영림 인테리어 필름 시공</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nonggal24-jpg.github.io/img/case6-after.jpg</image:loc>
+      <image:title>싱크대 앞 물에 썩은 강마루 부분교체</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nonggal24-jpg.github.io/img/case7-after.jpg</image:loc>
+      <image:title>이건마루 방 구석 강마루 부분교체·걸레받이 실리콘 마감</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nonggal24-jpg.github.io/img/case8-after.jpg</image:loc>
+      <image:title>복도 원목마루 부분보수</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nonggal24-jpg.github.io/img/case9-after.jpg</image:loc>
+      <image:title>창고 ㄷ자 무볼트 앵글선반 설치</image:title>
     </image:image>
     <image:image>
       <image:loc>https://nonggal24-jpg.github.io/img/case4-after.jpg</image:loc>
