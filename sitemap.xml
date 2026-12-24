@@ -3,12 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nonggal24-jpg.github.io/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://nonggal24-jpg.github.io/img/hero-shower.jpg</image:loc>
       <image:title>천안 펜타포트 샤워부스 10mm 강화유리 파티션 교체</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nonggal24-jpg.github.io/img/case11-after.jpg</image:loc>
+      <image:title>관공서 데코타일 1장 교체 및 바닥 시멘트 구멍 보수</image:title>
     </image:image>
     <image:image>
       <image:loc>https://nonggal24-jpg.github.io/img/case10-after.jpg</image:loc>
